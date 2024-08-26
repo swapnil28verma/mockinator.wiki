@@ -1,0 +1,5 @@
+### Welcome to mockinator, the backend API mocking library built for angular projects!!
+
+Usually, API mocking is generally something that is reserved for cases such as unit tests. However, one area that is often overlooked is parallelisation of frontend and backend development. Whenever a frontend team is working on a new feature request, often times there is a dependency for backend APIs to be available. These may result in delays, especially in cases where the backend developement team is already busy in some other task. Enter, mockinator. This library allows frontend developers to build mocks for APIs in seconds, allowing them to focus on their feature request immediately. In the meanwhile, the backend team may start development on the APIs, thus speeding up delivery of the final feature. 
+
+These pages will provide some information regarding the mockinator project, including contribution guidelines, how-tos and documentation. This will be an ongoing process, so make sure to check often for any new updates!!
